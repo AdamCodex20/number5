@@ -1,0 +1,162 @@
+/* ---------- Basics ---------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #FFFFF0;   /* ivory */
+  color: #333;
+}
+
+h2 {
+  text-align: center;
+  color: #800020;              /* burgundy */
+  margin-bottom: 30px;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  scroll-margin-top: 80px;     /* stops sticky navbar covering headings */
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #800020;
+  border-bottom: 3px solid #C9A84C;   /* gold */
+}
+
+.logo {
+  height: 50px;
+}
+
+.nav-links a {
+  color: #FFFFF0;
+  text-decoration: none;
+  margin-left: 25px;
+}
+
+.nav-links a:hover {
+  color: #C9A84C;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  min-height: 500px;
+  background-image: url("hero-serena.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-text {
+  background-color: rgba(249, 2, 2, 0.7);   /* burgundy overlay */
+  color: #FFFFF0;
+  padding: 40px;
+  margin: 20px;
+  max-width: 700px;
+}
+
+.hero-text h1 {
+  margin: 0 0 25px;
+  font-size: 2.2rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #C9A84C;
+  color: #800020;
+  padding: 12px 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #FFFFF0;
+}
+
+/* ---------- Room cards (2 per row) ---------- */
+.room-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.room-card {
+  flex: 1 1 calc(50% - 20px);   /* two per row */
+  background-color: #fff;
+  border: 2px solid #C9A84C;
+  padding: 25px;
+  text-align: center;
+}
+
+.room-card h3 {
+  margin-top: 0;
+  color: #800020;
+}
+
+.price {
+  color: #C9A84C;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* ---------- Comparison table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+th, td {
+  border: 1px solid #C9A84C;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #800020;
+  color: #fff;
+}
+
+td:first-child {
+  text-align: left;
+  font-weight: bold;
+}
+
+.yes {
+  color: green;
+  font-weight: bold;
+}
+
+.no {
+  color: red;
+  font-weight: bold;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+  .room-card {
+    flex: 1 1 100%;   /* one per row on phones */
+  }
+  .hero-text h1 {
+    font-size: 1.6rem;
+  }
+}
